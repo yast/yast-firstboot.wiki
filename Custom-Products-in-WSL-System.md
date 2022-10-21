@@ -18,8 +18,9 @@ or SLED product depending on the user preference.
 ### Configuration
 
 Then create the `/etc/YaST2/products.yaml` file with the list of products
-to register.
-
-See the [registration documentation](
+to register. See the [registration documentation](
 https://github.com/yast/yast-registration/wiki/Products-from-YAML-File)
 for more details.
+
+Then [enable the first boot system](
+https://github.com/yast/yast-firstboot#testing-environment) as usually.
