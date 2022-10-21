@@ -24,3 +24,11 @@ for more details.
 
 Then [enable the first boot system](
 https://github.com/yast/yast-firstboot#testing-environment) as usually.
+
+
+## Links
+
+- JIRA feature: https://jira.suse.com/browse/PED-1380
+- Implementation PR:
+  [yast-registration#581](https://github.com/yast/yast-registration/pull/581),
+  [yast-firstboot#140](https://github.com/yast/yast-firstboot/pull/140)
